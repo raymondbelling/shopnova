@@ -1,0 +1,16 @@
+{
+  "name": "shopnova",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "db:generate": "pnpm --filter @shopnova/db exec prisma generate",
+    "db:push": "pnpm --filter @shopnova/db exec prisma db push",
+    "db:migrate": "pnpm --filter @shopnova/db exec prisma migrate deploy",
+    "db:seed": "pnpm --filter @shopnova/db exec prisma db seed",
+    "db:studio": "pnpm --filter @shopnova/db exec prisma studio"
+  }
+}

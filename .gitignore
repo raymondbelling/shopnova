@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build outputs
+dist/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# prisma generated
+packages/db/node_modules/
+
+# expo / react native
+.expo/
+apps/mobile/.expo/
+apps/mobile/android/
+apps/mobile/ios/
+
+# debug / dev artefacts
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# turbo cache
+.turbo/
+
+# test coverage
+coverage/

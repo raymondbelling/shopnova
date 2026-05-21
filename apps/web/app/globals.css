@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #E94560;
+  --navy: #1A1A2E;
+}
+
+body { @apply bg-gray-50 text-gray-900 antialiased; }
